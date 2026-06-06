@@ -1,0 +1,9 @@
+# Compiled binary
+media_library
+
+# Build / object files
+*.o
+*.out
+
+# OS files
+.DS_Store
